@@ -1,6 +1,3 @@
-from sympy import true
-
-
 def is_safe(report):
     diffs = [report[i+1] - report[i] for i in range(len(report)-1)]
 
