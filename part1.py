@@ -15,9 +15,9 @@ def find_total_safe(data):
     reports_safety = [is_safe(report) for report in reports]
     return sum(reports_safety)
 
-
-# input.txt is copied from the advent of code
-with open("input.txt") as f:
-    data_input = f.read()
-total_safe = find_total_safe(data_input)
-print(total_safe)
+if __name__ == "__main__":
+    # input.txt is copied from the advent of code
+    with open("input.txt") as f:
+        data_input = f.read()
+    total_safe = find_total_safe(data_input)
+    print(total_safe)
